@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selectors</title>   
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        p{
+            margin: 10px 15px 10px 15px;
+            font-size: 20px;
+            padding: 1px 2px ;
+        }
+        .highlight{
+            background-color: red;
+        }
+        #header{
+            background-color: green;
+        }
+        input[type="text"]{
+            border: 2px solid rgb(95, 20, 171);
+        }
+        article p{
+            background-color: black;
+            font-style: italic;
+            color: #fff;
+            padding: 10px;
+        }
+        div > p{
+            background-color: yellow;
+        }
+        h1 + p{
+            font-weight: bold;
+        }
+        h2 ~ p{
+            color: orange;
+        }
+        a:hover{
+            background-color: #76b558;
+        }
+        p::first-letter{
+            font-weight: bold;
+        }
+        h1,h2,h3{
+            color: blueviolet;
+        }
+    </style> 
+</head>
+<body>
+    <header id="header"> This is the header</header>
+    <h1>Main Heading</h1>
+    <p>
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Sequi esse nostrum voluptatibus consectetur error, magni provident?
+    </p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nihil!</p>
+    <p class="highlight">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Facilis porro id dolorem!</p>
+
+    <input type="text" placeholder="Enter text here">
+    <article>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ut vitae eum asperiores necessitatibus.</p>
+    </article>
+    <div>
+        <p>i am a child</p>
+        <p>i am a child</p>
+        <section>
+            <p>i am a descendent</p>
+        </section>
+        <p>i am a child</p>
+    </div>
+    <h2>Sub Heading</h2>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Officia perferendis debitis vitae. Non!</p>
+    <div>
+        This is sibling div to h2.
+    </div>
+    <p>This is anotherv sibling paragraph to h2</p>
+    <a href="#">Hover me to see the psudeo class selector in action</a>
+    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Voluptates autem, aspernatur ipsa fugiat libero porro?</p>
+
+    <h3>Heading 3</h3>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint magni iusto nemo sapiente quia iure mollitia repellat dolores nostrum ullam.</p>
+</body>
+</html>

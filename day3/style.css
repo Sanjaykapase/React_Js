@@ -1,0 +1,51 @@
+body{
+    margin: 0;
+    padding: 20px;
+    background-color: #f1f5f1;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.container{
+    width: 100%;
+    max-width: 500px;
+    margin: 30px auto;
+}
+.registration-form{
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+}
+h1{
+    text-align: center;
+    color: #1e293b;
+}
+p{
+    text-align: center;
+    font-weight: bold;
+}
+label{
+    display:flexbox;
+    margin-top: 3px;
+    margin-bottom: 3px;
+    font-weight: bold;
+    color: #334255;
+}
+.gender-options label{
+    display: inline-block;
+    margin-right: 5px;
+    font-weight: normal;
+}
+button{
+    width: 45%;
+    padding: 10px;
+    margin-top: 3px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 10px;
+    cursor: pointer;
+}
+button.hover{
+    background-color: #14ca39;
+}
